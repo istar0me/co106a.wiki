@@ -36,7 +36,6 @@ chip v.s. pin
 * pin
     * 小寫開頭(如and)
     * lower-level chips listed in the PARTS section
-
 <hr>
 
 ### Week2(2017/9/20)
