@@ -31,7 +31,7 @@ hdl v.s. tst (簡易劃分)
 * git push origin master
 
 chip v.s. pin
-*chip
+* chip
     * 大寫開頭(如And)
 * pin
     * 小寫開頭(如and)
