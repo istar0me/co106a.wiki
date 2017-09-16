@@ -49,7 +49,7 @@
 * `git add -A`
     * -A功能?
 * `git commit -m “<Commit_message>”` // 更新差異
-    > 建議使用祈使句(如用change，而不要用changes,changed)
+> 建議使用祈使句(如用change，而不要用changes,changed)
 * `git push origin master`
 
 # Compilation(編譯)
