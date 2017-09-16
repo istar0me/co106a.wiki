@@ -1,20 +1,18 @@
 # 各章簡介
-### hardware
-* C1:elementary gates
-* C2:combinational gates
-* C3:registers and memory systems
-* C4:machine language of Hack platform
-* C5:computer design
-
-### low-level > high-level
-* C6:assembler
-* C7~8:VM(Virtual Machine) implementation
-
-### high-level language
-* C9:learning Jack language, preparing to develop the compiler and operating system
-* C10:syntax analysis(in compiler), parse tree
-* C11:how parse tree…
-* C12:standard language library, how does the OS work?
+* hardware
+    * C1:elementary gates
+    * C2:combinational gates
+    * C3:registers and memory systems
+    * C4:machine language of Hack platform
+    * C5:computer design
+* low-level > high-level
+    * C6:assembler
+    * C7~8:VM(Virtual Machine) implementation
+* high-level language
+    * C9:learning Jack language, preparing to develop the compiler and operating system
+    * C10:syntax analysis(in compiler), parse tree
+    * C11:how parse tree…
+    * C12:standard language library, how does the OS work?
 
 * Appendix A:HDL
 * Appendix B:test script
