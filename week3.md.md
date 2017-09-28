@@ -1,3 +1,6 @@
+![](media/week3note1.jpg)
+![](media/week3note2.jpg)
+
 # 雜記
 * Or8way 有兩種寫法
     * ![](media/dFa8rJ3tTUhV3fBB3P7J8AQD.jpg)
