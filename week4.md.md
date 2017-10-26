@@ -19,6 +19,10 @@
     * (能) `x | y` : Bit-wise Or
     * !(zx + yz) ≠ !(zx) & !(yz)
 
+# 問題
+* 沒有 ALU-nostat.hdl 檔案，是否要自行添加?
+* 七段顯示器的 tst 與 cmp 檔案是否自行添加?
+
 * Markdown 表格
     * 注意最左上角的欄位的內容左邊不能有空格
     ```markdown
