@@ -335,24 +335,24 @@ M=D // Memory[sum] = Data
 * 註 : 為節省空間，instruction[x] 縮寫成 i[x]
 * 註 : comp 代表 compute
 
-type   | name   |i[x]| description
--      | -      | -  | -
--      | -      | 15 | if(i[15]==0) {is A-instruction}<br>else if(i[15]==1) {is C-instruction}
--      | -      | 14 | 目前沒影響，當作保留位元，之後擴充時能使用
--      | -      | 13 | 目前沒影響，當作保留位元，之後擴充時能使用
-comp↓ | a      | 12 | if (a == 1) {A = M} else {A = A}
--      | c1(zx) | 11 | if (zx == 1) set x = 0        // 16-bit constant
--      | c2(nx) | 10 | if (nx == 1) set x = !x       // bitwise not
--      | c3(zy) |  9 | if (zy == 1) set y = 0        // 16-bit constant
--      | c4(ny) |  8 | if (ny == 1) set y = !y       // bitwise not
--      | c5(f)  |  7 | if (f == 1)  set out = x + y  // integer 2's complement addition<br>else if (f == 0)  set out = x & y  // bitwise and
--      | c6(no) |  6 | if (no == 1) set out = !out   // bitwise not<br>if (out == 0) set zr = 1
+|type   | name   |i[x]| description
+|-      | -      | -  | -
+|-      | -      | 15 | if(i[15]==0) {is A-instruction}<br>else if(i[15]==1) {is C-instruction}
+|-      | -      | 14 | 目前沒影響，當作保留位元，之後擴充時能使用
+|-      | -      | 13 | 目前沒影響，當作保留位元，之後擴充時能使用
+|comp↓ | a      | 12 | if (a == 1) {A = M} else {A = A}
+|-      | c1(zx) | 11 | if (zx == 1) set x = 0        // 16-bit constant
+|-      | c2(nx) | 10 | if (nx == 1) set x = !x       // bitwise not
+|-      | c3(zy) |  9 | if (zy == 1) set y = 0        // 16-bit constant
+|-      | c4(ny) |  8 | if (ny == 1) set y = !y       // bitwise not
+|-      | c5(f)  |  7 | if (f == 1)  set out = x + y  // integer 2's complement addition<br>else if (f == 0)  set out = x & y  // bitwise and
+|-      | c6(no) |  6 | if (no == 1) set out = !out   // bitwise not<br>if (out == 0) set zr = 1
 dest↓ | d1     |  5 | if(d1) {控制 A (A register)}
--      | d2     |  4 | if(d2) {控制 D (D register)}
--      | d3     |  3 | if(d3) {控制 M (Memory[A] (memory register addressed by A))}
+|-      | d2     |  4 | if(d2) {控制 D (D register)}
+|-      | d3     |  3 | if(d3) {控制 M (Memory[A] (memory register addressed by A))}
 jump↓ | j1     |  2 | if(out < 0) {j1}
--      | j2     |  1 | if(out = 0) {j2}
--      | j3     |  0 | if(out > 0) {j3}
+|-      | j2     |  1 | if(out = 0) {j2}
+|-      | j3     |  0 | if(out > 0) {j3}
 
 ![](media/20171123_110739.png)
 
