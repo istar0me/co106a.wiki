@@ -81,7 +81,7 @@
 
 其中特別注意 d1 (value[5])，就算 value[15] = 1，但只要 value[5] = 1，依舊能控制 A Register
 
-詳細內容可參考我 [第 11 週的筆記](./week11.md.md)
+詳細內容可參考我 [第 11 週的筆記](./week11.md)
 
 # Memory
 ![](media/Memory_address_value_table.jpg)
