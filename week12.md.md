@@ -108,13 +108,12 @@
     * A : 2<sup>13</sup> = 8192，等同於螢幕 Adress 的數量
 
 # 上課內容
-* 推薦要找入門的資料，可以搜尋 boilerplate + 要找的內容
-* 兩周後考試
+* 推薦要找入門的資料，可以搜尋 `boilerplate + <要找的主題>`
+* 兩周後[12/14(四)]考試
     * 範圍 : 全部，但主要是第 3~5 章
-    * 不排除會從上次的題目出
-    * 但主要是從 Register ~ Computer
-    * 可能會問 CPU 圖中裡面的 C 代表什麼
-    * 會給 C-instruction 的各項功能
+    * 不排除會從上次的題目出，但主要是從 Register ~ Computer
+    * 可能會問 CPU 圖中裡面的 C(Control bits) 代表什麼<br>![](media/20171202_020430.png)
+    * 只是考卷會提供 C-instruction 的各項功能<br>![](media/20171202_020249.png)
 
 ### C 語言
 * volatile : ?
