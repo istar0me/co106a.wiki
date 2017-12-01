@@ -107,6 +107,10 @@
 2. 為什麼 Screen 的 address 有 13-bit ?
     * A : 2<sup>13</sup> = 8192，等同於螢幕 Adress 的數量
 
+# 密技
+* 如果在某個地方卡住，可以參考老師的解答 : [ccckmit/nand2tetris_projects: my nand2tetris homework](https://github.com/ccckmit/nand2tetris_projects)
+* 或者詢問小恐龍 XD (前提是有空啦)
+
 # 上課內容
 * 推薦要找入門的資料，可以搜尋 `boilerplate + <要找的主題>`
 * 兩周後[12/14(四)]考試
