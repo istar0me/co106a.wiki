@@ -35,6 +35,7 @@ function forever() {
         if (KBD == 0) {
             print[i] = 0
         }
+        i++
     }
     forever()
 }
