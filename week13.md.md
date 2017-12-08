@@ -16,6 +16,8 @@
 * 主要是 CPU 的部分，Memory 與 Computer 的部分沒有很難
 
 ### 模擬試題解答(尚未打完)
+* 題目 : [exam.md · cccnqu/co106a Wiki](https://github.com/cccnqu/co106a/wiki/exam.md)
+
 2.(為方便辨識，中間以空白隔開)
 ```
 0000 0000 0001 1110
