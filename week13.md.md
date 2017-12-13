@@ -18,8 +18,20 @@
 # 模擬試題解題(尚未打完)
 * 題目 : [exam.md · cccnqu/co106a Wiki](https://github.com/cccnqu/co106a/wiki/exam.md)
 ### 1. RAM8 電路圖
-![](media/L99bTJyTYhbN5g4NNAHCSFEJ.jpg)
+![](media/Kaf0E60a7Vg8gb85E54YRDaf.jpg)
 * HackHDL 程式 :
+```
+DMux8Way(in=load,sel=address,a=la,b=lb,c=lc,d=ld,e=le,f=lf,g=lg,h=lh);
+    Register(in=in,load=la,out=ra);
+    Register(in=in,load=lb,out=rb); 
+    Register(in=in,load=lc,out=rc);
+    Register(in=in,load=ld,out=rd);
+    Register(in=in,load=le,out=re);
+    Register(in=in,load=lf,out=rf);
+    Register(in=in,load=lg,out=rg);
+    Register(in=in,load=lh,out=rh);
+    Mux8Way16(a=ra,b=rb,c=rc,d=rd,e=re,f=rf,g=rg,h=rh,sel=address,out=out);
+```
 
 ### 2. 請將下列組合語言翻成二進位機器碼
 ```
