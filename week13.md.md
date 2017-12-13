@@ -91,6 +91,10 @@ M=D
 
 ### 5. 請寫出下列 HackCPU 控制電路中指定項目的布林式
 ![](media/hackcpu.png)
+* 如果把 CPU 畫成電路圖 :
+![](media/5S9NBB4eBJXdAFfYbayfM3eF.jpg)
+* 再將每個 C 都寫成一個式子 :
+![](media/UW6C3R413eSK0L4283tWM8E8.jpg)
 
 ### 6. 請說明下列指令在 HackCPU 中執行時，那些指定項目布林式的值會是什麼，這會如何影響資料的流動與計算。
 * M=D+1 // 其中 D 的值目前為 3
